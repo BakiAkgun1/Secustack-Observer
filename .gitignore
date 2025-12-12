@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist/
+build/
+
+# Logs
+logs/*.log
+logs/**/*.log
+logs/**/*
+!logs/**/.gitkeep
+*.log
+dlp_report.json
+anomaly_report.json
+
+# Data
+data/test-data/*
+!data/test-data/.gitkeep
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Elasticsearch data
+docker/elk/es_data/
+
+# Osquery
+/var/osquery/
+/var/log/osquery/
+
+# Environment variables
+.env
+.env.local
+
